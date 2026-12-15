@@ -27,11 +27,11 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[echomind-ai](https://github.com/shiva12140/echomind-ai)** | Privacy-first macOS messaging intelligence copilot powered by Antigravity Cloud AI (0 MB local LLM, zero auto-send) | `Python`, `Swift`, `SQLite FTS5` |
-| **[Prepify](https://github.com/shiva12140/Prepify)** | Full-stack AI interview & study assistant with Vapi voice interviews, ChromaDB PDF RAG chat, and Groq quizzes | `FastAPI`, `React`, `TypeScript`, `ChromaDB` |
-| **[SkillSync-AI](https://github.com/shiva12140/SkillSync-AI)** | AI-powered ATS resume screening, CV tailoring, and cover letter generator | `FastAPI`, `React`, `Vite`, `NVIDIA NIM` |
-| **[ledraa](https://github.com/shiva12140/ledraa)** | Agent-native accounting and Indian tax/GST notice AI reply workspace | `SvelteKit`, `TypeScript`, `Drizzle ORM`, `PostgreSQL` |
-| **[student-performance-prediction-ml](https://github.com/shiva12140/student-performance-prediction-ml)** | End-to-end ML classification pipeline & Streamlit web predictor | `Python`, `scikit-learn`, `Streamlit`, `pandas` |
+| **[echomind-ai](https://github.com/shivaaa-git/echomind-ai)** | Privacy-first macOS messaging intelligence copilot powered by Antigravity Cloud AI (0 MB local LLM, zero auto-send) | `Python`, `Swift`, `SQLite FTS5` |
+| **[Prepify](https://github.com/shivaaa-git/Prepify)** | Full-stack AI interview & study assistant with Vapi voice interviews, ChromaDB PDF RAG chat, and Groq quizzes | `FastAPI`, `React`, `TypeScript`, `ChromaDB` |
+| **[SkillSync-AI](https://github.com/shivaaa-git/SkillSync-AI)** | AI-powered ATS resume screening, CV tailoring, and cover letter generator | `FastAPI`, `React`, `Vite`, `NVIDIA NIM` |
+| **[ledraa](https://github.com/shivaaa-git/ledraa)** | Agent-native accounting and Indian tax/GST notice AI reply workspace | `SvelteKit`, `TypeScript`, `Drizzle ORM`, `PostgreSQL` |
+| **[student-performance-prediction-ml](https://github.com/shivaaa-git/student-performance-prediction-ml)** | End-to-end ML classification pipeline & Streamlit web predictor | `Python`, `scikit-learn`, `Streamlit`, `pandas` |
 
 ---
 
